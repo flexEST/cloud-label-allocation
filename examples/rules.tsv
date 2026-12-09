@@ -1,0 +1,6 @@
+id	from	to	priority	center	tags
+platform-before-cutover	2026-01-01	2026-04-01	0	platform	app=relay
+delivery-after-cutover	2026-04-01		0	delivery	app=relay
+analytics-prod	2026-01-01		0	analytics	env=prod;team=insights
+research-prod	2026-01-01		0	research	app=model;env=prod
+sandbox-owner	2026-01-01		0	engineering	env=dev

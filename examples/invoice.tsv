@@ -1,0 +1,7 @@
+id	date	currency	minor	tags
+compute-before	2026-03-31	USD	3050	app=relay
+compute-after	2026-04-01	USD	4250	app=relay
+credit-after	2026-04-02	USD	-500	app=relay
+model-training	2026-04-02	USD	1800	app=model;team=insights;env=prod
+untagged-storage	2026-04-02	USD	900	
+sandbox-eu	2026-04-02	EUR	1100	env=dev
